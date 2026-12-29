@@ -1,17 +1,10 @@
 # Kitsune 2.0
 
+<img width="2048" height="768" alt="image" src="https://github.com/user-attachments/assets/90ed9f8d-f87c-4ff0-bfc3-db6c4c274a8a" />
+
 > **Anonymous-service scanner + Share Browser** — fast, read-only discovery of exposed services, with an embedded web UI for browsing what it finds.
 
-```text
- /$$       /$$   /$$                                                 
-| $$      |__/  | $$                                                 
-| $$   /$$ /$$ /$$$$$$   /$$$$$$$ /$$   /$$ /$$$$$$$   /$$$$$$       
-| $$  /$$/| $$|_  $$_/  /$$_____/| $$  | $$| $$__  $$ /$$__  $$      
-| $$$$$$/ | $$  | $$   |  $$$$$$ | $$  | $$| $$  \ $$| $$$$$$$$      
-| $$_  $$ | $$  | $$ /$$\____  $$| $$  | $$| $$  | $$| $$_____/      
-| $$ \  $$| $$  |  $$$$//$$$$$$$/|  $$$$$$/| $$  | $$|  $$$$$$$      
-|__/  \__/|__/   \___/ |_______/  \______/ |__/  |__/ \_______/      
-```
+
 
 [![Go](https://img.shields.io/badge/Go-1.23%2B-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
