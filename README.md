@@ -154,6 +154,8 @@ when FTP is selected, otherwise to the first selected service. FTP/21 retains th
 bare-IP ledger key; other services use `ip:port`.
 
 ### Companion web UI: `kitsuneui`
+<img width="1797" height="1031" alt="image" src="https://github.com/user-attachments/assets/03f9cfed-7eac-4b15-8994-ce15e084ff44" />
+
 
 `kitsuneui` is the browser front-end for everything discovered in `results.txt` / `scanned.db`.
 It is the same binary as `kitsune`: invoking it as `kitsuneui` selects UI mode automatically, or
